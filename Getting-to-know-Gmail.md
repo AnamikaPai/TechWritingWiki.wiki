@@ -7,5 +7,5 @@ Gmail by Google is one of the most popular web clients for email because it's fr
 2. [Create and send emails](#Creating-and-Sending-an-email)
 3. [Search for email based on various search filters](#Searching-for-emails-based-on-various-search-filters)
 
-![Sample Text](https://github.com/AnamikaPai/TechWritingWiki/blob/d48f0a486aa9fc3e0d3fed95369d07ebd75bd73f/gmail_Logo.jpg)
+![](https://github.com/AnamikaPai/TechWritingWiki/blob/d48f0a486aa9fc3e0d3fed95369d07ebd75bd73f/gmail_Logo.jpg)
 
